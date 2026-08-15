@@ -2,7 +2,7 @@ import pandas as pd
 
 # Sample student dataset
 data = {
-    "Name": ["Amit", "Rahul", "Sneha", "Priya", "Mohit"],
+    "Name": ["Rohan", "Deva", "Licky", "Priya", "Mohit"],
     "Age": [20, 21, None, 20, 22],
     "Height": [170, None, 165, 160, 172],
     "Weight": [65, 70, 55, None, 68],
